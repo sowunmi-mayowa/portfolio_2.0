@@ -54,10 +54,16 @@ const Hero = () => {
         <motion.div variants={itemVariants}>
           <TypewriterEffectSmooth words={words} />
         </motion.div>
-        <motion.h1 variants={itemVariants} className="text-2xl md:text-4xl font-bold">
-          Full-Stack React and Node.js Developer in Nigeria
+        <motion.h1
+          variants={itemVariants}
+          className="text-2xl md:text-4xl font-bold"
+        >
+          Full-Stack Developer in Nigeria
         </motion.h1>
-        <motion.p variants={itemVariants} className="mt-2 text-md md:text-lg max-w-xl">
+        <motion.p
+          variants={itemVariants}
+          className="mt-2 text-md md:text-lg max-w-xl"
+        >
           I help businesses turn ideas into fast, accessible web applications
           using React, Next.js, Node.js, MongoDB, and Firebase.
         </motion.p>
