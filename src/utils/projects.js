@@ -7,6 +7,8 @@ import projectImg6 from "../assets/project-img6.png";
 import projectImg7 from "../assets/project-img7.png";
 import projectImg8 from "../assets/project-img8.png";
 import projectImg9 from "../assets/project-img9.png";
+import projectImg10 from "../assets/mybrandqr.png";
+import projectImg11 from "../assets/project-img11.png";
 
 export const projectData = [
   {
@@ -20,6 +22,30 @@ export const projectData = [
     isGithubAvailable: false,
     description:
       "InterviewChip is an online repository of curated interview questions . It helps job seekers prepare effectively by providing a wide range of commonly asked questions across various topics and difficulty levels.",
+  },
+  {
+    id: 2,
+    slug: "mybarndqr",
+    title: "MyBranddQr",
+    company: "Flagship product",
+    stack: ["Nextjs", "Tailwind", "supabase", "bachs"],
+    link: "https://www.mybrandqr.com.ng/",
+    image: projectImg10,
+    isGithubAvailable: false,
+    description:
+      "MybrandQr is a platform that allows users to create and manage their own custom branded QR codes with their brand logo at the center of the qr code. It provides a simple and efficient way for businesses and individuals to generate QR codes that can be used for marketing, promotions, and other purposes.",
+  },
+  {
+    id: 2,
+    slug: "myquickservedigitals",
+    title: "MyQuickServeDigitals",
+    company: "Client product",
+    stack: ["Nextjs", "Tailwind", "firebase", "paypal"],
+    link: "https://myquickservedigital.co.uk/",
+    image: projectImg11,
+    isGithubAvailable: false,
+    description:
+      "MyQuickServeDigitals is a platform that offers a wide range of services like web development. digital marketing but focuses mostly on offering the services of a virtual assistant. It provides a simple and efficient way for businesses and individuals to get their work done by hiring a virtual assistant.",
   },
   {
     id: 2,
