@@ -1,7 +1,7 @@
 import { Link, useParams } from "react-router-dom";
 import Navbar from "../assets/components/Navbar";
 import Footer from "../assets/components/Footer";
-import Seo from "../components/Seo";
+import Seo, { SITE_URL } from "../components/Seo";
 import { projectData } from "../utils/projects";
 
 const ProjectDetail = () => {
@@ -23,8 +23,8 @@ const ProjectDetail = () => {
     "@type": "CreativeWork",
     name: project.title,
     description: project.description,
-    url: `https://devmayowa.dev/projects/${project.slug}`,
-    creator: { "@type": "Person", name: "Mayowa Sowunmi", url: "https://devmayowa.dev" },
+    url: `${SITE_URL}/projects/${project.slug}`,
+    creator: { "@type": "Person", name: "Mayowa Sowunmi", url: SITE_URL },
     keywords: project.stack.join(", "),
   };
 

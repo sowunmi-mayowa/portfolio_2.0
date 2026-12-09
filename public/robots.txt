@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://devmayowa.dev/sitemap.xml
+Sitemap: https://devayowa.com.ng/sitemap.xml

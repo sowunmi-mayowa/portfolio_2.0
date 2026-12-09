@@ -1,6 +1,6 @@
 import { useEffect } from "react";
 
-const SITE_URL = "https://devmayowa.dev";
+export const SITE_URL = "https://devayowa.com.ng";
 
 const upsertMeta = (selector, attributes) => {
   let element = document.head.querySelector(selector);
