@@ -1,4 +1,6 @@
-import React from 'react'
+import React, { useEffect } from 'react'
+import { useLocation, useNavigate } from 'react-router-dom'
+import { scroller } from 'react-scroll'
 import Navbar from '../assets/components/Navbar'
 import Hero from './HomeComponents/Hero'
 import Tech from './HomeComponents/Tech'
@@ -10,6 +12,24 @@ import Seo from '../components/Seo'
 import Faq, { faqSchema } from './HomeComponents/Faq'
 
 const Home = () => {
+  const location = useLocation()
+  const navigate = useNavigate()
+
+  useEffect(() => {
+    const section = location.state?.scrollTo
+    if (!section) return
+
+    const timeoutId = window.setTimeout(() => {
+      scroller.scrollTo(section, { smooth: true, duration: 500 })
+      navigate(location.pathname + location.search + location.hash, {
+        replace: true,
+        state: null,
+      })
+    }, 0)
+
+    return () => window.clearTimeout(timeoutId)
+  }, [location, navigate])
+
   return (
     <div className='bg-[#f9f9f9] dark:bg-[#000810]'>
         <Seo
